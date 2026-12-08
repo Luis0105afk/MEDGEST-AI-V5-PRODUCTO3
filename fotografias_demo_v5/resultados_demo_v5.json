@@ -1,0 +1,596 @@
+{
+    "modelo": "CNN V5",
+    "origen": "VALIDACION",
+    "umbral": 70.0,
+    "total_analizadas": 297,
+    "total_correctas": 195,
+    "exactitud_validacion": 65.66,
+    "total_seleccionadas": 30,
+    "total_validas_70": 29,
+    "tiempo_segundos": 6436.97,
+    "categorias": {
+        "1_DEDO": {
+            "fotografias_originales": 49,
+            "aciertos": 40,
+            "aciertos_umbral_70": 29,
+            "seleccionadas": [
+                {
+                    "archivo": "C:\\Users\\luiis\\Downloads\\MEDGEST_AI\\dataset_v5_depurado_20261203_002419_504365\\validacion\\1_DEDO\\20261202_234537_9a2ae1_1_DEDO_0050.jpg",
+                    "etiqueta": "1_DEDO",
+                    "prediccion": "1_DEDO",
+                    "confianza": 92.38029479980469,
+                    "geometria": "1_DEDO",
+                    "mano_localizada": true,
+                    "probabilidades": {
+                        "1_DEDO": 92.38029479980469,
+                        "2_DEDOS": 1.8923372030258179,
+                        "MANO_COMPLETA": 0.12449830770492554,
+                        "PULGAR_ARRIBA": 1.9580665826797485,
+                        "PUNO": 0.298001229763031,
+                        "SIN_MANO": 3.3468093872070312
+                    },
+                    "imagen": "1_DEDO\\1_DEDO_01.jpg",
+                    "validada_70": true
+                },
+                {
+                    "archivo": "C:\\Users\\luiis\\Downloads\\MEDGEST_AI\\dataset_v5_depurado_20261203_002419_504365\\validacion\\1_DEDO\\20261202_234537_9a2ae1_1_DEDO_0031.jpg",
+                    "etiqueta": "1_DEDO",
+                    "prediccion": "1_DEDO",
+                    "confianza": 92.03631591796875,
+                    "geometria": "1_DEDO",
+                    "mano_localizada": true,
+                    "probabilidades": {
+                        "1_DEDO": 92.03631591796875,
+                        "2_DEDOS": 5.644899368286133,
+                        "MANO_COMPLETA": 0.2637437880039215,
+                        "PULGAR_ARRIBA": 0.7073071599006653,
+                        "PUNO": 0.40020957589149475,
+                        "SIN_MANO": 0.9475229978561401
+                    },
+                    "imagen": "1_DEDO\\1_DEDO_02.jpg",
+                    "validada_70": true
+                },
+                {
+                    "archivo": "C:\\Users\\luiis\\Downloads\\MEDGEST_AI\\dataset_v5_depurado_20261203_002419_504365\\validacion\\1_DEDO\\20261202_234537_9a2ae1_1_DEDO_0032.jpg",
+                    "etiqueta": "1_DEDO",
+                    "prediccion": "1_DEDO",
+                    "confianza": 90.7103042602539,
+                    "geometria": "1_DEDO",
+                    "mano_localizada": true,
+                    "probabilidades": {
+                        "1_DEDO": 90.7103042602539,
+                        "2_DEDOS": 1.2177667617797852,
+                        "MANO_COMPLETA": 0.2818182706832886,
+                        "PULGAR_ARRIBA": 0.86272794008255,
+                        "PUNO": 3.2986488342285156,
+                        "SIN_MANO": 3.6287269592285156
+                    },
+                    "imagen": "1_DEDO\\1_DEDO_03.jpg",
+                    "validada_70": true
+                },
+                {
+                    "archivo": "C:\\Users\\luiis\\Downloads\\MEDGEST_AI\\dataset_v5_depurado_20261203_002419_504365\\validacion\\1_DEDO\\20261202_234537_9a2ae1_1_DEDO_0019.jpg",
+                    "etiqueta": "1_DEDO",
+                    "prediccion": "1_DEDO",
+                    "confianza": 81.43427276611328,
+                    "geometria": "1_DEDO",
+                    "mano_localizada": true,
+                    "probabilidades": {
+                        "1_DEDO": 81.43427276611328,
+                        "2_DEDOS": 4.151737689971924,
+                        "MANO_COMPLETA": 0.5593226552009583,
+                        "PULGAR_ARRIBA": 2.407336473464966,
+                        "PUNO": 0.9981913566589355,
+                        "SIN_MANO": 10.449140548706055
+                    },
+                    "imagen": "1_DEDO\\1_DEDO_04.jpg",
+                    "validada_70": true
+                },
+                {
+                    "archivo": "C:\\Users\\luiis\\Downloads\\MEDGEST_AI\\dataset_v5_depurado_20261203_002419_504365\\validacion\\1_DEDO\\20261202_234537_9a2ae1_1_DEDO_0003.jpg",
+                    "etiqueta": "1_DEDO",
+                    "prediccion": "1_DEDO",
+                    "confianza": 70.6152114868164,
+                    "geometria": "1_DEDO",
+                    "mano_localizada": true,
+                    "probabilidades": {
+                        "1_DEDO": 70.6152114868164,
+                        "2_DEDOS": 2.5214622020721436,
+                        "MANO_COMPLETA": 0.3936558961868286,
+                        "PULGAR_ARRIBA": 0.6336377859115601,
+                        "PUNO": 0.5339112281799316,
+                        "SIN_MANO": 25.302114486694336
+                    },
+                    "imagen": "1_DEDO\\1_DEDO_05.jpg",
+                    "validada_70": true
+                }
+            ]
+        },
+        "2_DEDOS": {
+            "fotografias_originales": 49,
+            "aciertos": 5,
+            "aciertos_umbral_70": 4,
+            "seleccionadas": [
+                {
+                    "archivo": "C:\\Users\\luiis\\Downloads\\MEDGEST_AI\\dataset_v5_depurado_20261203_002419_504365\\validacion\\2_DEDOS\\20261202_234537_9a2ae1_2_DEDOS_0005.jpg",
+                    "etiqueta": "2_DEDOS",
+                    "prediccion": "2_DEDOS",
+                    "confianza": 93.238525390625,
+                    "geometria": "2_DEDOS",
+                    "mano_localizada": true,
+                    "probabilidades": {
+                        "1_DEDO": 2.2911460399627686,
+                        "2_DEDOS": 93.238525390625,
+                        "MANO_COMPLETA": 2.192552089691162,
+                        "PULGAR_ARRIBA": 2.0831027030944824,
+                        "PUNO": 0.037226784974336624,
+                        "SIN_MANO": 0.15744628012180328
+                    },
+                    "imagen": "2_DEDOS\\2_DEDOS_01.jpg",
+                    "validada_70": true
+                },
+                {
+                    "archivo": "C:\\Users\\luiis\\Downloads\\MEDGEST_AI\\dataset_v5_depurado_20261203_002419_504365\\validacion\\2_DEDOS\\20261202_234537_9a2ae1_2_DEDOS_0006.jpg",
+                    "etiqueta": "2_DEDOS",
+                    "prediccion": "2_DEDOS",
+                    "confianza": 90.89874267578125,
+                    "geometria": "2_DEDOS",
+                    "mano_localizada": true,
+                    "probabilidades": {
+                        "1_DEDO": 0.5195537805557251,
+                        "2_DEDOS": 90.89874267578125,
+                        "MANO_COMPLETA": 6.870822429656982,
+                        "PULGAR_ARRIBA": 1.6003350019454956,
+                        "PUNO": 0.03160181641578674,
+                        "SIN_MANO": 0.0789431631565094
+                    },
+                    "imagen": "2_DEDOS\\2_DEDOS_02.jpg",
+                    "validada_70": true
+                },
+                {
+                    "archivo": "C:\\Users\\luiis\\Downloads\\MEDGEST_AI\\dataset_v5_depurado_20261203_002419_504365\\validacion\\2_DEDOS\\20261202_234537_9a2ae1_2_DEDOS_0002.jpg",
+                    "etiqueta": "2_DEDOS",
+                    "prediccion": "2_DEDOS",
+                    "confianza": 76.05474090576172,
+                    "geometria": "2_DEDOS",
+                    "mano_localizada": true,
+                    "probabilidades": {
+                        "1_DEDO": 5.551420211791992,
+                        "2_DEDOS": 76.05474090576172,
+                        "MANO_COMPLETA": 4.5982818603515625,
+                        "PULGAR_ARRIBA": 12.952591896057129,
+                        "PUNO": 0.17969700694084167,
+                        "SIN_MANO": 0.6632722616195679
+                    },
+                    "imagen": "2_DEDOS\\2_DEDOS_03.jpg",
+                    "validada_70": true
+                },
+                {
+                    "archivo": "C:\\Users\\luiis\\Downloads\\MEDGEST_AI\\dataset_v5_depurado_20261203_002419_504365\\validacion\\2_DEDOS\\20261202_234537_9a2ae1_2_DEDOS_0004.jpg",
+                    "etiqueta": "2_DEDOS",
+                    "prediccion": "2_DEDOS",
+                    "confianza": 70.14834594726562,
+                    "geometria": "2_DEDOS",
+                    "mano_localizada": true,
+                    "probabilidades": {
+                        "1_DEDO": 10.21233081817627,
+                        "2_DEDOS": 70.14834594726562,
+                        "MANO_COMPLETA": 8.662470817565918,
+                        "PULGAR_ARRIBA": 7.981717586517334,
+                        "PUNO": 0.49963417649269104,
+                        "SIN_MANO": 2.4955055713653564
+                    },
+                    "imagen": "2_DEDOS\\2_DEDOS_04.jpg",
+                    "validada_70": true
+                },
+                {
+                    "archivo": "C:\\Users\\luiis\\Downloads\\MEDGEST_AI\\dataset_v5_depurado_20261203_002419_504365\\validacion\\2_DEDOS\\20261202_234537_9a2ae1_2_DEDOS_0013.jpg",
+                    "etiqueta": "2_DEDOS",
+                    "prediccion": "2_DEDOS",
+                    "confianza": 64.39073181152344,
+                    "geometria": "2_DEDOS",
+                    "mano_localizada": true,
+                    "probabilidades": {
+                        "1_DEDO": 0.8181734085083008,
+                        "2_DEDOS": 64.39073181152344,
+                        "MANO_COMPLETA": 29.26712989807129,
+                        "PULGAR_ARRIBA": 3.898714780807495,
+                        "PUNO": 0.7332510948181152,
+                        "SIN_MANO": 0.8920068740844727
+                    },
+                    "imagen": "2_DEDOS\\2_DEDOS_05.jpg",
+                    "validada_70": false
+                }
+            ]
+        },
+        "MANO_COMPLETA": {
+            "fotografias_originales": 50,
+            "aciertos": 21,
+            "aciertos_umbral_70": 13,
+            "seleccionadas": [
+                {
+                    "archivo": "C:\\Users\\luiis\\Downloads\\MEDGEST_AI\\dataset_v5_depurado_20261203_002419_504365\\validacion\\MANO_COMPLETA\\20261202_234537_9a2ae1_MANO_COMPLETA_0010.jpg",
+                    "etiqueta": "MANO_COMPLETA",
+                    "prediccion": "MANO_COMPLETA",
+                    "confianza": 97.94158935546875,
+                    "geometria": "MANO_COMPLETA",
+                    "mano_localizada": true,
+                    "probabilidades": {
+                        "1_DEDO": 0.024669235572218895,
+                        "2_DEDOS": 1.595657467842102,
+                        "MANO_COMPLETA": 97.94158935546875,
+                        "PULGAR_ARRIBA": 0.03162636607885361,
+                        "PUNO": 0.26296892762184143,
+                        "SIN_MANO": 0.14349301159381866
+                    },
+                    "imagen": "MANO_COMPLETA\\MANO_COMPLETA_01.jpg",
+                    "validada_70": true
+                },
+                {
+                    "archivo": "C:\\Users\\luiis\\Downloads\\MEDGEST_AI\\dataset_v5_depurado_20261203_002419_504365\\validacion\\MANO_COMPLETA\\20261202_234537_9a2ae1_MANO_COMPLETA_0009.jpg",
+                    "etiqueta": "MANO_COMPLETA",
+                    "prediccion": "MANO_COMPLETA",
+                    "confianza": 94.30633544921875,
+                    "geometria": "MANO_COMPLETA",
+                    "mano_localizada": true,
+                    "probabilidades": {
+                        "1_DEDO": 0.06030970811843872,
+                        "2_DEDOS": 4.299200534820557,
+                        "MANO_COMPLETA": 94.30633544921875,
+                        "PULGAR_ARRIBA": 0.10423731058835983,
+                        "PUNO": 0.2879990339279175,
+                        "SIN_MANO": 0.9419174194335938
+                    },
+                    "imagen": "MANO_COMPLETA\\MANO_COMPLETA_02.jpg",
+                    "validada_70": true
+                },
+                {
+                    "archivo": "C:\\Users\\luiis\\Downloads\\MEDGEST_AI\\dataset_v5_depurado_20261203_002419_504365\\validacion\\MANO_COMPLETA\\20261202_234537_9a2ae1_MANO_COMPLETA_0021.jpg",
+                    "etiqueta": "MANO_COMPLETA",
+                    "prediccion": "MANO_COMPLETA",
+                    "confianza": 89.8801040649414,
+                    "geometria": "MANO_COMPLETA",
+                    "mano_localizada": true,
+                    "probabilidades": {
+                        "1_DEDO": 0.45838281512260437,
+                        "2_DEDOS": 6.416347503662109,
+                        "MANO_COMPLETA": 89.8801040649414,
+                        "PULGAR_ARRIBA": 0.1472865641117096,
+                        "PUNO": 1.3428236246109009,
+                        "SIN_MANO": 1.755049467086792
+                    },
+                    "imagen": "MANO_COMPLETA\\MANO_COMPLETA_03.jpg",
+                    "validada_70": true
+                },
+                {
+                    "archivo": "C:\\Users\\luiis\\Downloads\\MEDGEST_AI\\dataset_v5_depurado_20261203_002419_504365\\validacion\\MANO_COMPLETA\\20261202_234537_9a2ae1_MANO_COMPLETA_0006.jpg",
+                    "etiqueta": "MANO_COMPLETA",
+                    "prediccion": "MANO_COMPLETA",
+                    "confianza": 80.6433334350586,
+                    "geometria": "MANO_COMPLETA",
+                    "mano_localizada": true,
+                    "probabilidades": {
+                        "1_DEDO": 2.784602642059326,
+                        "2_DEDOS": 8.347212791442871,
+                        "MANO_COMPLETA": 80.6433334350586,
+                        "PULGAR_ARRIBA": 0.6339390873908997,
+                        "PUNO": 4.477142333984375,
+                        "SIN_MANO": 3.1137735843658447
+                    },
+                    "imagen": "MANO_COMPLETA\\MANO_COMPLETA_04.jpg",
+                    "validada_70": true
+                },
+                {
+                    "archivo": "C:\\Users\\luiis\\Downloads\\MEDGEST_AI\\dataset_v5_depurado_20261203_002419_504365\\validacion\\MANO_COMPLETA\\20261202_234537_9a2ae1_MANO_COMPLETA_0041.jpg",
+                    "etiqueta": "MANO_COMPLETA",
+                    "prediccion": "MANO_COMPLETA",
+                    "confianza": 73.2918472290039,
+                    "geometria": "MANO_COMPLETA",
+                    "mano_localizada": true,
+                    "probabilidades": {
+                        "1_DEDO": 6.548658847808838,
+                        "2_DEDOS": 12.676437377929688,
+                        "MANO_COMPLETA": 73.2918472290039,
+                        "PULGAR_ARRIBA": 0.20172438025474548,
+                        "PUNO": 2.88982892036438,
+                        "SIN_MANO": 4.391498565673828
+                    },
+                    "imagen": "MANO_COMPLETA\\MANO_COMPLETA_05.jpg",
+                    "validada_70": true
+                }
+            ]
+        },
+        "PULGAR_ARRIBA": {
+            "fotografias_originales": 50,
+            "aciertos": 36,
+            "aciertos_umbral_70": 26,
+            "seleccionadas": [
+                {
+                    "archivo": "C:\\Users\\luiis\\Downloads\\MEDGEST_AI\\dataset_v5_depurado_20261203_002419_504365\\validacion\\PULGAR_ARRIBA\\20261202_234537_9a2ae1_PULGAR_ARRIBA_0029.jpg",
+                    "etiqueta": "PULGAR_ARRIBA",
+                    "prediccion": "PULGAR_ARRIBA",
+                    "confianza": 96.99407196044922,
+                    "geometria": "PULGAR_ARRIBA",
+                    "mano_localizada": true,
+                    "probabilidades": {
+                        "1_DEDO": 1.0255422592163086,
+                        "2_DEDOS": 0.2235686480998993,
+                        "MANO_COMPLETA": 0.10522310435771942,
+                        "PULGAR_ARRIBA": 96.99407196044922,
+                        "PUNO": 1.4921543598175049,
+                        "SIN_MANO": 0.15943829715251923
+                    },
+                    "imagen": "PULGAR_ARRIBA\\PULGAR_ARRIBA_01.jpg",
+                    "validada_70": true
+                },
+                {
+                    "archivo": "C:\\Users\\luiis\\Downloads\\MEDGEST_AI\\dataset_v5_depurado_20261203_002419_504365\\validacion\\PULGAR_ARRIBA\\20261202_234537_9a2ae1_PULGAR_ARRIBA_0030.jpg",
+                    "etiqueta": "PULGAR_ARRIBA",
+                    "prediccion": "PULGAR_ARRIBA",
+                    "confianza": 95.29794311523438,
+                    "geometria": "PULGAR_ARRIBA",
+                    "mano_localizada": true,
+                    "probabilidades": {
+                        "1_DEDO": 1.1138781309127808,
+                        "2_DEDOS": 0.7961112260818481,
+                        "MANO_COMPLETA": 0.46813711524009705,
+                        "PULGAR_ARRIBA": 95.29794311523438,
+                        "PUNO": 1.9556959867477417,
+                        "SIN_MANO": 0.36824360489845276
+                    },
+                    "imagen": "PULGAR_ARRIBA\\PULGAR_ARRIBA_02.jpg",
+                    "validada_70": true
+                },
+                {
+                    "archivo": "C:\\Users\\luiis\\Downloads\\MEDGEST_AI\\dataset_v5_depurado_20261203_002419_504365\\validacion\\PULGAR_ARRIBA\\20261202_234537_9a2ae1_PULGAR_ARRIBA_0038.jpg",
+                    "etiqueta": "PULGAR_ARRIBA",
+                    "prediccion": "PULGAR_ARRIBA",
+                    "confianza": 90.03335571289062,
+                    "geometria": "PULGAR_ARRIBA",
+                    "mano_localizada": true,
+                    "probabilidades": {
+                        "1_DEDO": 5.39936637878418,
+                        "2_DEDOS": 0.9012505412101746,
+                        "MANO_COMPLETA": 0.2677278518676758,
+                        "PULGAR_ARRIBA": 90.03335571289062,
+                        "PUNO": 2.563124179840088,
+                        "SIN_MANO": 0.8351766467094421
+                    },
+                    "imagen": "PULGAR_ARRIBA\\PULGAR_ARRIBA_03.jpg",
+                    "validada_70": true
+                },
+                {
+                    "archivo": "C:\\Users\\luiis\\Downloads\\MEDGEST_AI\\dataset_v5_depurado_20261203_002419_504365\\validacion\\PULGAR_ARRIBA\\20261202_234537_9a2ae1_PULGAR_ARRIBA_0044.jpg",
+                    "etiqueta": "PULGAR_ARRIBA",
+                    "prediccion": "PULGAR_ARRIBA",
+                    "confianza": 81.03913879394531,
+                    "geometria": "PULGAR_ARRIBA",
+                    "mano_localizada": true,
+                    "probabilidades": {
+                        "1_DEDO": 2.270420551300049,
+                        "2_DEDOS": 0.5805992484092712,
+                        "MANO_COMPLETA": 0.6740611791610718,
+                        "PULGAR_ARRIBA": 81.03913879394531,
+                        "PUNO": 14.296221733093262,
+                        "SIN_MANO": 1.139553189277649
+                    },
+                    "imagen": "PULGAR_ARRIBA\\PULGAR_ARRIBA_04.jpg",
+                    "validada_70": true
+                },
+                {
+                    "archivo": "C:\\Users\\luiis\\Downloads\\MEDGEST_AI\\dataset_v5_depurado_20261203_002419_504365\\validacion\\PULGAR_ARRIBA\\20261202_234537_9a2ae1_PULGAR_ARRIBA_0041.jpg",
+                    "etiqueta": "PULGAR_ARRIBA",
+                    "prediccion": "PULGAR_ARRIBA",
+                    "confianza": 75.54890441894531,
+                    "geometria": "PULGAR_ARRIBA",
+                    "mano_localizada": true,
+                    "probabilidades": {
+                        "1_DEDO": 3.6733086109161377,
+                        "2_DEDOS": 1.091251015663147,
+                        "MANO_COMPLETA": 1.9442590475082397,
+                        "PULGAR_ARRIBA": 75.54890441894531,
+                        "PUNO": 11.535799980163574,
+                        "SIN_MANO": 6.206483840942383
+                    },
+                    "imagen": "PULGAR_ARRIBA\\PULGAR_ARRIBA_05.jpg",
+                    "validada_70": true
+                }
+            ]
+        },
+        "PUNO": {
+            "fotografias_originales": 49,
+            "aciertos": 45,
+            "aciertos_umbral_70": 39,
+            "seleccionadas": [
+                {
+                    "archivo": "C:\\Users\\luiis\\Downloads\\MEDGEST_AI\\dataset_v5_depurado_20261203_002419_504365\\validacion\\PUNO\\20261202_234537_9a2ae1_PUNO_0043.jpg",
+                    "etiqueta": "PUNO",
+                    "prediccion": "PUNO",
+                    "confianza": 99.10343170166016,
+                    "geometria": "PUNO",
+                    "mano_localizada": true,
+                    "probabilidades": {
+                        "1_DEDO": 0.07234307378530502,
+                        "2_DEDOS": 0.022009313106536865,
+                        "MANO_COMPLETA": 0.03264285624027252,
+                        "PULGAR_ARRIBA": 0.7348531484603882,
+                        "PUNO": 99.10343170166016,
+                        "SIN_MANO": 0.03472927212715149
+                    },
+                    "imagen": "PUNO\\PUNO_01.jpg",
+                    "validada_70": true
+                },
+                {
+                    "archivo": "C:\\Users\\luiis\\Downloads\\MEDGEST_AI\\dataset_v5_depurado_20261203_002419_504365\\validacion\\PUNO\\20261202_234537_9a2ae1_PUNO_0011.jpg",
+                    "etiqueta": "PUNO",
+                    "prediccion": "PUNO",
+                    "confianza": 95.66793060302734,
+                    "geometria": "PUNO",
+                    "mano_localizada": true,
+                    "probabilidades": {
+                        "1_DEDO": 0.3166670799255371,
+                        "2_DEDOS": 0.5431166887283325,
+                        "MANO_COMPLETA": 1.5312495231628418,
+                        "PULGAR_ARRIBA": 1.6099152565002441,
+                        "PUNO": 95.66793060302734,
+                        "SIN_MANO": 0.3311249613761902
+                    },
+                    "imagen": "PUNO\\PUNO_02.jpg",
+                    "validada_70": true
+                },
+                {
+                    "archivo": "C:\\Users\\luiis\\Downloads\\MEDGEST_AI\\dataset_v5_depurado_20261203_002419_504365\\validacion\\PUNO\\20261202_234537_9a2ae1_PUNO_0015.jpg",
+                    "etiqueta": "PUNO",
+                    "prediccion": "PUNO",
+                    "confianza": 90.12964630126953,
+                    "geometria": "PUNO",
+                    "mano_localizada": true,
+                    "probabilidades": {
+                        "1_DEDO": 2.843017578125,
+                        "2_DEDOS": 0.17533396184444427,
+                        "MANO_COMPLETA": 0.24696770310401917,
+                        "PULGAR_ARRIBA": 5.696678638458252,
+                        "PUNO": 90.12964630126953,
+                        "SIN_MANO": 0.9083542227745056
+                    },
+                    "imagen": "PUNO\\PUNO_03.jpg",
+                    "validada_70": true
+                },
+                {
+                    "archivo": "C:\\Users\\luiis\\Downloads\\MEDGEST_AI\\dataset_v5_depurado_20261203_002419_504365\\validacion\\PUNO\\20261202_234537_9a2ae1_PUNO_0037.jpg",
+                    "etiqueta": "PUNO",
+                    "prediccion": "PUNO",
+                    "confianza": 80.56189727783203,
+                    "geometria": "PUNO",
+                    "mano_localizada": true,
+                    "probabilidades": {
+                        "1_DEDO": 0.8699285984039307,
+                        "2_DEDOS": 0.2090875506401062,
+                        "MANO_COMPLETA": 0.6816976070404053,
+                        "PULGAR_ARRIBA": 13.6212158203125,
+                        "PUNO": 80.56189727783203,
+                        "SIN_MANO": 4.05617618560791
+                    },
+                    "imagen": "PUNO\\PUNO_04.jpg",
+                    "validada_70": true
+                },
+                {
+                    "archivo": "C:\\Users\\luiis\\Downloads\\MEDGEST_AI\\dataset_v5_depurado_20261203_002419_504365\\validacion\\PUNO\\20261202_234537_9a2ae1_PUNO_0035.jpg",
+                    "etiqueta": "PUNO",
+                    "prediccion": "PUNO",
+                    "confianza": 73.05571746826172,
+                    "geometria": "PUNO",
+                    "mano_localizada": true,
+                    "probabilidades": {
+                        "1_DEDO": 0.6997473835945129,
+                        "2_DEDOS": 0.18362586200237274,
+                        "MANO_COMPLETA": 1.3137849569320679,
+                        "PULGAR_ARRIBA": 8.218661308288574,
+                        "PUNO": 73.05571746826172,
+                        "SIN_MANO": 16.528467178344727
+                    },
+                    "imagen": "PUNO\\PUNO_05.jpg",
+                    "validada_70": true
+                }
+            ]
+        },
+        "SIN_MANO": {
+            "fotografias_originales": 50,
+            "aciertos": 48,
+            "aciertos_umbral_70": 47,
+            "seleccionadas": [
+                {
+                    "archivo": "C:\\Users\\luiis\\Downloads\\MEDGEST_AI\\dataset_v5_depurado_20261203_002419_504365\\validacion\\SIN_MANO\\20261202_234537_9a2ae1_SIN_MANO_0044.jpg",
+                    "etiqueta": "SIN_MANO",
+                    "prediccion": "SIN_MANO",
+                    "confianza": 98.91881561279297,
+                    "geometria": "SIN_MANO",
+                    "mano_localizada": false,
+                    "probabilidades": {
+                        "1_DEDO": 0.392242431640625,
+                        "2_DEDOS": 0.5033551454544067,
+                        "MANO_COMPLETA": 0.13763141632080078,
+                        "PULGAR_ARRIBA": 0.01294694934040308,
+                        "PUNO": 0.03501460328698158,
+                        "SIN_MANO": 98.91881561279297
+                    },
+                    "imagen": "SIN_MANO\\SIN_MANO_01.jpg",
+                    "validada_70": true
+                },
+                {
+                    "archivo": "C:\\Users\\luiis\\Downloads\\MEDGEST_AI\\dataset_v5_depurado_20261203_002419_504365\\validacion\\SIN_MANO\\20261202_234537_9a2ae1_SIN_MANO_0007.jpg",
+                    "etiqueta": "SIN_MANO",
+                    "prediccion": "SIN_MANO",
+                    "confianza": 94.74217987060547,
+                    "geometria": "SIN_MANO",
+                    "mano_localizada": false,
+                    "probabilidades": {
+                        "1_DEDO": 4.2126030921936035,
+                        "2_DEDOS": 0.9311131238937378,
+                        "MANO_COMPLETA": 0.045097433030605316,
+                        "PULGAR_ARRIBA": 0.046714719384908676,
+                        "PUNO": 0.02229423075914383,
+                        "SIN_MANO": 94.74217987060547
+                    },
+                    "imagen": "SIN_MANO\\SIN_MANO_02.jpg",
+                    "validada_70": true
+                },
+                {
+                    "archivo": "C:\\Users\\luiis\\Downloads\\MEDGEST_AI\\dataset_v5_depurado_20261203_002419_504365\\validacion\\SIN_MANO\\20261202_234537_9a2ae1_SIN_MANO_0019.jpg",
+                    "etiqueta": "SIN_MANO",
+                    "prediccion": "SIN_MANO",
+                    "confianza": 90.60138702392578,
+                    "geometria": "SIN_MANO",
+                    "mano_localizada": false,
+                    "probabilidades": {
+                        "1_DEDO": 4.444600582122803,
+                        "2_DEDOS": 4.096648693084717,
+                        "MANO_COMPLETA": 0.3034383952617645,
+                        "PULGAR_ARRIBA": 0.4054247736930847,
+                        "PUNO": 0.14850400388240814,
+                        "SIN_MANO": 90.60138702392578
+                    },
+                    "imagen": "SIN_MANO\\SIN_MANO_03.jpg",
+                    "validada_70": true
+                },
+                {
+                    "archivo": "C:\\Users\\luiis\\Downloads\\MEDGEST_AI\\dataset_v5_depurado_20261203_002419_504365\\validacion\\SIN_MANO\\20261202_234537_9a2ae1_SIN_MANO_0013.jpg",
+                    "etiqueta": "SIN_MANO",
+                    "prediccion": "SIN_MANO",
+                    "confianza": 81.87295532226562,
+                    "geometria": "SIN_MANO",
+                    "mano_localizada": false,
+                    "probabilidades": {
+                        "1_DEDO": 12.88111686706543,
+                        "2_DEDOS": 4.147615909576416,
+                        "MANO_COMPLETA": 0.257592111825943,
+                        "PULGAR_ARRIBA": 0.5292995572090149,
+                        "PUNO": 0.3114292025566101,
+                        "SIN_MANO": 81.87295532226562
+                    },
+                    "imagen": "SIN_MANO\\SIN_MANO_04.jpg",
+                    "validada_70": true
+                },
+                {
+                    "archivo": "C:\\Users\\luiis\\Downloads\\MEDGEST_AI\\dataset_v5_depurado_20261203_002419_504365\\validacion\\SIN_MANO\\20261202_234537_9a2ae1_SIN_MANO_0029.jpg",
+                    "etiqueta": "SIN_MANO",
+                    "prediccion": "SIN_MANO",
+                    "confianza": 87.23049926757812,
+                    "geometria": "SIN_MANO",
+                    "mano_localizada": false,
+                    "probabilidades": {
+                        "1_DEDO": 11.68999195098877,
+                        "2_DEDOS": 1.0551905632019043,
+                        "MANO_COMPLETA": 0.009341344237327576,
+                        "PULGAR_ARRIBA": 0.00986157264560461,
+                        "PUNO": 0.0051223947666585445,
+                        "SIN_MANO": 87.23049926757812
+                    },
+                    "imagen": "SIN_MANO\\SIN_MANO_05.jpg",
+                    "validada_70": true
+                }
+            ]
+        }
+    },
+    "errores": []
+}
